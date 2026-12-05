@@ -1,0 +1,23 @@
+
+{
+  "sources": [
+    {
+      "name": "MMA Source 1",
+      "category": "mma",
+      "type": "rss",
+      "url": "ADD_AUTHORISED_RSS_FEED"
+    },
+    {
+      "name": "Boxing Source 1",
+      "category": "boxing",
+      "type": "rss",
+      "url": "ADD_AUTHORISED_RSS_FEED"
+    },
+    {
+      "name": "Bare Knuckle Source 1",
+      "category": "bare-knuckle",
+      "type": "rss",
+      "url": "ADD_AUTHORISED_RSS_FEED"
+    }
+  ]
+}
