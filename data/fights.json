@@ -1,0 +1,33 @@
+
+[
+  {
+    "title": "Example Fighter A vs Example Fighter B",
+    "category": "mma",
+    "promotion": "UFC",
+    "event": "Example Event",
+    "date": "2026-12-01",
+    "thumbnail": "",
+    "videoId": "",
+    "url": ""
+  },
+  {
+    "title": "Example Boxer A vs Example Boxer B",
+    "category": "boxing",
+    "promotion": "Boxing",
+    "event": "Example Boxing Event",
+    "date": "2026-11-28",
+    "thumbnail": "",
+    "videoId": "",
+    "url": ""
+  },
+  {
+    "title": "Example Fighter C vs Example Fighter D",
+    "category": "bare-knuckle",
+    "promotion": "BKFC",
+    "event": "Example BKFC Event",
+    "date": "2026-11-25",
+    "thumbnail": "",
+    "videoId": "",
+    "url": ""
+  }
+]
