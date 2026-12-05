@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Combat Replay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">COMBAT<span>REPLAY</span></div>
+    <div class="subtitle">THE FIGHT LIBRARY</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Every fight.<br><span>One place.</span></h1>
+      <p>Discover the latest combat sports replays.</p>
+    </section>
+
+    <input id="search" type="search"
+      placeholder="Search fighters, events or promotions...">
+
+    <nav class="filters">
+      <button class="active" data-category="all">All</button>
+      <button data-category="mma">MMA</button>
+      <button data-category="boxing">Boxing</button>
+      <button data-category="bare-knuckle">Bare Knuckle</button>
+    </nav>
+
+    <h2>Latest fights</h2>
+    <div id="fight-list" class="fight-grid"></div>
+
+    <div id="player" class="player hidden">
+      <button id="close-player">✕ Close</button>
+      <h2 id="player-title"></h2>
+      <div class="video-container">
+        <iframe id="video" allowfullscreen
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+      <a id="original-link" target="_blank"
+        rel="noopener noreferrer">Watch original video ↗</a>
+    </div>
+  </main>
+
+  <footer>COMBAT REPLAY · MMA · BOXING · BARE KNUCKLE</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
