@@ -1,0 +1,159 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #101116;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 6%;
+  background: #171820;
+  border-bottom: 1px solid #292a33;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo span { color: #ed3434; }
+
+.subtitle {
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 5px;
+}
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero { padding: 45px 0 25px; }
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 70px);
+  line-height: 1;
+  margin: 0;
+  font-weight: 900;
+}
+
+.hero h1 span { color: #ed3434; }
+
+.hero p { color: #aaa; }
+
+input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 8px;
+  background: #20212a;
+  color: white;
+  border: 1px solid #363743;
+  font-size: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 22px 0 35px;
+}
+
+button {
+  cursor: pointer;
+  padding: 11px 18px;
+  background: #242530;
+  color: white;
+  border: 0;
+  border-radius: 6px;
+}
+
+button.active, button:hover {
+  background: #ed3434;
+}
+
+h2 { margin: 25px 0; }
+
+.fight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.fight {
+  background: #1b1c25;
+  border: 1px solid #30313b;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .2s;
+}
+
+.fight:hover { transform: translateY(-4px); }
+
+.fight img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  background: #292a33;
+}
+
+.fight-info { padding: 15px; }
+
+.tag {
+  color: #ff5656;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.fight h3 { margin: 10px 0; }
+
+.fight p { color: #999; font-size: 13px; }
+
+.player {
+  margin: 35px 0;
+  padding: 20px;
+  background: #1b1c25;
+  border-radius: 10px;
+}
+
+.hidden { display: none; }
+
+.video-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+#original-link {
+  display: inline-block;
+  color: #ff6464;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 10px;
+  color: #777;
+  font-size: 11px;
+}
+
+@media(max-width: 500px) {
+  main { width: 92%; }
+  .fight-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .fight-info { padding: 10px; }
+  .fight h3 { font-size: 14px; }
+}
